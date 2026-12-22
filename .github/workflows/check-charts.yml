@@ -1,0 +1,47 @@
+name: Chart Notifier
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # Step baru untuk mengatasi error "Cannot find module 'dotenv'"
+      - name: Install Dependencies
+        run: npm install dotenv
+
+      - name: Run Compare
+        run: node scripts/compare-charts.js
+        env:
+          ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+
+      - name: Commit Hashes
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+
+          git add hashes.json
+
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "update chart hashes"
+            git push
+          fi
+
