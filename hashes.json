@@ -1,10 +1,15 @@
 {
-  "🍎 Apple Music Daily": "ec9385a8312f89119084949319a52b3411be2c06bdef53215ed4bcf59ec22d93",
-  "⚡ Apple Music Realtime": "143e306336ca43841eca0d765bfd250e0ca8788dbdba77fb12e43651a0c5dcc2",
-  "💿 Apple Music Albums": "af57c759ebbdd068289d56d86ea630a731ce69d7564757498951bb0e99f6db8b",
-  "🎵 Deezer": "430aae26ff19275c7df1473c5cca7ed5e0ef66cf58ce230d60a8a4d2dcecc490",
-  "🎧 Shazam": "36f39a2bf6204b6484c264967da25ebb290f666442059488e5320e33295c86fe",
-  "🟢 Spotify Chart": "a3b7dc0f9b4580c149c4a6c9f1711438d45b140f144f82dc48d880ef23aade45",
-  "🔢 Spotify Counter": "11c7978fa877e81e873385c6c13aea3f484bd28b9adf8c8a539ce6949e227356",
-  "▶️ YouTube": "eec92cd121cf08065715dd0f57a9159747abfc21a9220a19d67ab1fc34513c44"
+  "_version": 2,
+  "🟢 Spotify Chart": "efa8d9d385a2f070e07a41851ba1977a4223e83d30fd367c5a257918f266743c",
+  "🔢 Spotify Counter": "1427840b11c08801d5630cbd04b0b0349375f5f7b5b11dfc57c07bd187ed7a4f",
+  "📜 Spotify History": "7a989b5a390826a53142d8575216d345c5ccfaebd7deb9e88dca8c4beff4cd8d",
+  "🍎 Apple Music Daily": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "⚡ Apple Music Songs (All Genres)": "3d808a54e4836e5d334a7cfd66f9f3b5a37426ebf4fd462a354d7cb0e01297f9",
+  "💿 Apple Music Albums (All Genres)": "6b9e83463181b6c181c29c42495500c8e03aafef66746b5f78fac4fb0f6b1d7b",
+  "🎶 iTunes Songs": "c141ec01b38cbe987066f1a800ca20e0c6adac380a43d882d475da7193b7ce01",
+  "📀 iTunes Albums": "b544aa76d3218911aeacdb2d519457534f517db73f9a874a81717744d4e21940",
+  "▶️ YouTube": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "🎵 Deezer": "f7fc2475bf0588e3ef468521c9a665da64a6c56d69d4405d161302f5a06fdd61",
+  "🎧 Shazam": "0684b12b778c350a9af16e396cd742ee703612c2bf8e144321874af62c58f3d9",
+  "🏆 Digital Artist": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 }
